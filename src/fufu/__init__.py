@@ -1,1 +1,3 @@
-"""FUFU: Forecasting and Unified Flexibility for Utilities."""\n\n__version__ = "0.1.0"\n
+"""FUFU: Forecasting and Unified Flexibility for Utilities."""
+
+__version__ = "0.1.0"
