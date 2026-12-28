@@ -1,6 +1,6 @@
 # FUFU
 
-**Forecasting and Unified Flexibility for Utilities**
+**Forecasting with Unified Flexibility for Utilities**
 
 An open-source research and engineering project exploring privacy-preserving
 energy forecasting and flexible energy management for utilities.
